@@ -30,53 +30,60 @@ kotlin {
     applyDefaultHierarchyTemplate()
 
     androidTarget {
-        publishLibraryVariants("release")
-        compilerOptions {
-            jvmTarget.set(JvmTarget.JVM_11)
-        }
+//        publishLibraryVariants("release")
+//        compilerOptions {
+//            jvmTarget.set(JvmTarget.JVM_11)
+//        }
     }
 
-    jvm("desktop") {
-        compilerOptions {
-            jvmTarget.set(JvmTarget.JVM_11)
-        }
-    }
-
-    js(IR) {
-        browser()
-    }
-
-    wasmJs {
-        browser {
-            testTask {
-                enabled = false
-            }
-        }
-    }
+//    jvm("desktop") {
+//        compilerOptions {
+//            jvmTarget.set(JvmTarget.JVM_11)
+//        }
+//    }
+//
+//    js(IR) {
+//        browser()
+//    }
+//
+//    wasmJs {
+//        browser {
+//            testTask {
+//                enabled = false
+//            }
+//        }
+//    }
 
     iosX64()
     iosArm64()
     iosSimulatorArm64()
 
+    ohosArm64()
+
     sourceSets.commonMain.dependencies {
-        implementation(libs.compose.foundation)
-        implementation(libs.compose.ui)
+//        implementation(libs.compose.foundation)
+//        implementation(libs.compose.ui)
+        val kuiklyVersion = "2.16.0-2.0.21-ohos"
+        implementation("com.tencent.kuikly-open:core:${kuiklyVersion}")
+        implementation("com.tencent.kuikly-open:core-annotations:${kuiklyVersion}")
+        implementation("com.tencent.kuikly-open:compose:${kuiklyVersion}")
+
     }
 
     sourceSets.commonTest.dependencies {
         implementation(kotlin("test"))
     }
 
-    sourceSets.named("desktopTest").dependencies {
-        implementation(libs.compose.ui.test)
-        implementation(compose.desktop.currentOs)
-    }
-
-    sourceSets.androidInstrumentedTest.dependencies {
-        implementation(libs.compose.ui.test)
-        implementation(libs.androidx.ui.test.junit4)
-        implementation(libs.androidx.runner)
-    }
+//    sourceSets.named("desktopTest").dependencies {
+//        implementation(libs.compose.ui.test)
+//        implementation(compose.desktop.currentOs)
+//    }
+//
+//    sourceSets.androidInstrumentedTest.dependencies {
+//        implementation(libs.compose.ui.test)
+//        implementation(libs.androidx.ui.test.junit4)
+//        implementation(libs.androidx.runner)
+//    }
 }
 
 android {
@@ -93,7 +100,7 @@ android {
     }
 
     compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_11
-        targetCompatibility = JavaVersion.VERSION_11
+        sourceCompatibility = JavaVersion.VERSION_21
+        targetCompatibility = JavaVersion.VERSION_21
     }
 }

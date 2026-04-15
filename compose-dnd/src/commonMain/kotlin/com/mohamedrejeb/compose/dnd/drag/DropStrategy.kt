@@ -15,10 +15,10 @@
  */
 package com.mohamedrejeb.compose.dnd.drag
 
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.geometry.Size
 import com.mohamedrejeb.compose.dnd.drop.DropTargetState
 import com.mohamedrejeb.compose.dnd.utils.MathUtils
+import com.tencent.kuikly.compose.ui.geometry.Offset
+import com.tencent.kuikly.compose.ui.geometry.Size
 
 /**
  * Strategy for determining which drop target receives the dragged item when

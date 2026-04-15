@@ -1,6 +1,6 @@
 [versions]
-kotlin = "2.3.20"
-compose = "1.10.3"
+kotlin = "2.0.21-KBA-010"
+compose = "1.7.3"
 material3 = "1.10.0-alpha05"
 material-icons-extended = "1.7.3"
 agp = "8.13.2"
@@ -12,7 +12,7 @@ androidx-core-ktx = "1.18.0"
 jetbrains-navigation-compose = "2.9.2"
 runner = "1.7.0"
 spotless = "8.4.0"
-vanniktech-maven-publish = "0.36.0"
+vanniktech-maven-publish = "0.35.0"
 
 [libraries]
 androidx-runner = { module = "androidx.test:runner", version.ref = "runner" }

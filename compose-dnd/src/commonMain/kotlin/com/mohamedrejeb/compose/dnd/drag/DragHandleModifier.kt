@@ -15,13 +15,13 @@
  */
 package com.mohamedrejeb.compose.dnd.drag
 
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.input.pointer.pointerInput
-import androidx.compose.ui.layout.onPlaced
-import androidx.compose.ui.layout.positionInRoot
 import com.mohamedrejeb.compose.dnd.DragAndDropState
 import com.mohamedrejeb.compose.dnd.gesture.detectDragStartGesture
+import com.tencent.kuikly.compose.ui.Modifier
+import com.tencent.kuikly.compose.ui.geometry.Offset
+import com.tencent.kuikly.compose.ui.input.pointer.pointerInput
+import com.tencent.kuikly.compose.ui.layout.onPlaced
+import com.tencent.kuikly.compose.ui.layout.positionInRoot
 import kotlinx.coroutines.delay
 
 /**

@@ -15,7 +15,7 @@
  */
 package com.mohamedrejeb.compose.dnd.drag
 
-import androidx.compose.ui.geometry.Offset
+import com.tencent.kuikly.compose.ui.geometry.Offset
 
 /**
  * Axis constraint for drag movement.

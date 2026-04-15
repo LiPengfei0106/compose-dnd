@@ -4,6 +4,8 @@ enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 pluginManagement {
     includeBuild("convention-plugins")
     repositories {
+        maven("https://mirrors.tencent.com/nexus/repository/maven-tencent")
+        maven("https://mirrors.tencent.com/nexus/repository/maven-public")
         maven("https://maven.pkg.jetbrains.space/public/p/compose/dev")
         google()
         gradlePluginPortal()
@@ -15,6 +17,8 @@ pluginManagement {
 dependencyResolutionManagement {
     @Suppress("UnstableApiUsage")
     repositories {
+        maven("https://mirrors.tencent.com/nexus/repository/maven-tencent")
+        maven("https://mirrors.tencent.com/nexus/repository/maven-public")
         google()
         mavenCentral()
         mavenLocal()
@@ -30,8 +34,8 @@ include(
     ":compose-dnd",
 
     // sample
-    ":sample:common",
-    ":sample:android",
-    ":sample:desktop",
-    ":sample:web",
+//    ":sample:common",
+//    ":sample:android",
+//    ":sample:desktop",
+//    ":sample:web",
 )

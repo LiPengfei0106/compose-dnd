@@ -4,9 +4,9 @@ plugins {
 
 mavenPublishing {
     publishToMavenCentral()
-    signAllPublications()
+//    signAllPublications()
 
-    coordinates(group.toString(), project.name, version.toString())
+    coordinates(group.toString(), project.name, "0.5.0-kuikly")
 
     pom {
         name.set("Compose Drag and Drop")

@@ -18,8 +18,8 @@ package com.mohamedrejeb.compose.dnd.drag
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Modifier
 import com.mohamedrejeb.compose.dnd.DragAndDropState
+import com.tencent.kuikly.compose.ui.Modifier
 
 /**
  * Draggable item scope

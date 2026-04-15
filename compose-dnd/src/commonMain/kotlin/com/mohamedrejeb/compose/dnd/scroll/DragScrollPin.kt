@@ -15,13 +15,13 @@
  */
 package com.mohamedrejeb.compose.dnd.scroll
 
-import androidx.compose.foundation.lazy.LazyListState
-import androidx.compose.foundation.lazy.grid.LazyGridState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
-import androidx.compose.ui.Modifier
 import com.mohamedrejeb.compose.dnd.DragAndDropState
 import com.mohamedrejeb.compose.dnd.annotation.ExperimentalDndApi
+import com.tencent.kuikly.compose.foundation.lazy.LazyListState
+import com.tencent.kuikly.compose.foundation.lazy.grid.LazyGridState
+import com.tencent.kuikly.compose.ui.Modifier
 
 /**
  * Pins the scroll position of a [LazyListState] during an active drag.

@@ -15,10 +15,10 @@
  */
 package com.mohamedrejeb.compose.dnd.drop
 
-import androidx.compose.ui.Alignment
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.geometry.Size
 import com.mohamedrejeb.compose.dnd.drag.DraggedItemState
+import com.tencent.kuikly.compose.ui.Alignment
+import com.tencent.kuikly.compose.ui.geometry.Offset
+import com.tencent.kuikly.compose.ui.geometry.Size
 
 class DropTargetState<T> internal constructor(
     key: Any,

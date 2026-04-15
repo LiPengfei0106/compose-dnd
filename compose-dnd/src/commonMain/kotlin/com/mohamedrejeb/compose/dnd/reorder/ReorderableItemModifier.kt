@@ -15,19 +15,19 @@
  */
 package com.mohamedrejeb.compose.dnd.reorder
 
-import androidx.compose.animation.core.AnimationSpec
-import androidx.compose.animation.core.SpringSpec
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.Alignment
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.geometry.Size
 import com.mohamedrejeb.compose.dnd.DragAndDropState
 import com.mohamedrejeb.compose.dnd.drag.DragAxis
 import com.mohamedrejeb.compose.dnd.drag.DraggedItemState
 import com.mohamedrejeb.compose.dnd.drag.DropStrategy
 import com.mohamedrejeb.compose.dnd.drag.draggableItem
 import com.mohamedrejeb.compose.dnd.drop.dropTarget
+import com.tencent.kuikly.compose.animation.core.AnimationSpec
+import com.tencent.kuikly.compose.animation.core.SpringSpec
+import com.tencent.kuikly.compose.ui.Alignment
+import com.tencent.kuikly.compose.ui.Modifier
+import com.tencent.kuikly.compose.ui.geometry.Offset
+import com.tencent.kuikly.compose.ui.geometry.Size
 
 /**
  * Mark this composable as a reorderable item (both draggable and a drop target).

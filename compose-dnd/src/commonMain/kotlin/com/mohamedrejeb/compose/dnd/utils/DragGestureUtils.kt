@@ -15,16 +15,16 @@
  */
 package com.mohamedrejeb.compose.dnd.utils
 
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.input.pointer.AwaitPointerEventScope
-import androidx.compose.ui.input.pointer.PointerEvent
-import androidx.compose.ui.input.pointer.PointerEventPass
-import androidx.compose.ui.input.pointer.PointerId
-import androidx.compose.ui.input.pointer.PointerInputChange
-import androidx.compose.ui.input.pointer.PointerType
-import androidx.compose.ui.input.pointer.changedToUpIgnoreConsumed
-import androidx.compose.ui.platform.ViewConfiguration
-import androidx.compose.ui.unit.dp
+import com.tencent.kuikly.compose.ui.geometry.Offset
+import com.tencent.kuikly.compose.ui.input.pointer.AwaitPointerEventScope
+import com.tencent.kuikly.compose.ui.input.pointer.PointerEvent
+import com.tencent.kuikly.compose.ui.input.pointer.PointerEventPass
+import com.tencent.kuikly.compose.ui.input.pointer.PointerId
+import com.tencent.kuikly.compose.ui.input.pointer.PointerInputChange
+import com.tencent.kuikly.compose.ui.input.pointer.PointerType
+import com.tencent.kuikly.compose.ui.input.pointer.changedToUpIgnoreConsumed
+import com.tencent.kuikly.compose.ui.platform.ViewConfiguration
+import com.tencent.kuikly.compose.ui.unit.dp
 import kotlin.math.abs
 import kotlin.math.sign
 

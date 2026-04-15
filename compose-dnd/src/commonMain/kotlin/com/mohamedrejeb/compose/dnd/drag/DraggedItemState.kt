@@ -16,7 +16,7 @@
 package com.mohamedrejeb.compose.dnd.drag
 
 import androidx.compose.runtime.Immutable
-import androidx.compose.ui.geometry.Offset
+import com.tencent.kuikly.compose.ui.geometry.Offset
 
 /**
  * State of the dragged item

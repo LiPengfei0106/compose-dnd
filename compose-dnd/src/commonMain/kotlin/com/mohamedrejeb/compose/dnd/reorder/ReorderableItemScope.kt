@@ -18,11 +18,11 @@ package com.mohamedrejeb.compose.dnd.reorder
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Modifier
 import com.mohamedrejeb.compose.dnd.DragAndDropState
 import com.mohamedrejeb.compose.dnd.drag.DragHandleModifier
 import com.mohamedrejeb.compose.dnd.drag.DraggableItemScope
 import com.mohamedrejeb.compose.dnd.drag.DraggableItemState
+import com.tencent.kuikly.compose.ui.Modifier
 
 /**
  * Scope for [ReorderableItem] content. Extends [DraggableItemScope] with

@@ -16,9 +16,9 @@
 package com.mohamedrejeb.compose.dnd.reorder
 
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.Modifier
 import com.mohamedrejeb.compose.dnd.DragAndDropContainer
 import com.mohamedrejeb.compose.dnd.annotation.ExperimentalDndApi
+import com.tencent.kuikly.compose.ui.Modifier
 
 /**
  * Container for reorder,

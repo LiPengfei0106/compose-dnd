@@ -15,9 +15,8 @@
  */
 package com.mohamedrejeb.compose.dnd.utils
 
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.geometry.Size
-import androidx.compose.ui.unit.plus
+import com.tencent.kuikly.compose.ui.geometry.Offset
+import com.tencent.kuikly.compose.ui.geometry.Size
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.pow
